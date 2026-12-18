@@ -110,7 +110,7 @@ hyper-util = { version = "0.1", features = ["client-legacy", "client-proxy", "ht
 libc = { version = "0.2" }
 linux-raw-sys = { version = "0.12", default-features = false, features = ["auxvec", "elf", "errno", "general", "ioctl", "no_std", "prctl"] }
 object = { version = "0.40", default-features = false, features = ["archive", "read_core", "unaligned", "write"] }
-pulley-interpreter-af972fb15260cd59 = { package = "pulley-interpreter", version = "48", default-features = false, features = ["disas", "interp", "std"] }
+pulley-interpreter-af972fb15260cd59 = { package = "pulley-interpreter", version = "51", default-features = false, features = ["disas", "interp", "std"] }
 rustix = { version = "1", features = ["fs", "mm", "param", "process", "termios", "time"] }
 time = { version = "0.3", features = ["formatting", "parsing"] }
 tokio = { version = "1", features = ["full"] }
@@ -121,7 +121,7 @@ wasmtime-internal-core-af972fb15260cd59 = { package = "wasmtime-internal-core", 
 [target.x86_64-unknown-linux-gnu.build-dependencies]
 cranelift-bitset-460a3860acfbbddd = { package = "cranelift-bitset", version = "0.135", default-features = false, features = ["enable-serde"] }
 libc = { version = "0.2" }
-pulley-interpreter-af972fb15260cd59 = { package = "pulley-interpreter", version = "48", default-features = false, features = ["disas", "interp", "std"] }
+pulley-interpreter-af972fb15260cd59 = { package = "pulley-interpreter", version = "51", default-features = false, features = ["disas", "interp", "std"] }
 wasmtime-internal-core-af972fb15260cd59 = { package = "wasmtime-internal-core", version = "48", default-features = false, features = ["anyhow", "serde", "std"] }
 
 [target.aarch64-apple-darwin.dependencies]
@@ -132,7 +132,7 @@ hyper = { version = "1", features = ["full"] }
 hyper-util = { version = "0.1", features = ["client-legacy", "client-proxy", "http1", "http2", "server"] }
 libc = { version = "0.2", features = ["extra_traits"] }
 object = { version = "0.40", default-features = false, features = ["archive", "read_core", "unaligned", "write"] }
-pulley-interpreter-af972fb15260cd59 = { package = "pulley-interpreter", version = "48", default-features = false, features = ["disas", "interp", "std"] }
+pulley-interpreter-af972fb15260cd59 = { package = "pulley-interpreter", version = "51", default-features = false, features = ["disas", "interp", "std"] }
 rustix = { version = "1", features = ["fs", "mm", "param", "process", "termios", "time"] }
 time = { version = "0.3", features = ["formatting", "parsing"] }
 tokio = { version = "1", features = ["full"] }
@@ -143,7 +143,7 @@ wasmtime-internal-core-af972fb15260cd59 = { package = "wasmtime-internal-core", 
 [target.aarch64-apple-darwin.build-dependencies]
 cranelift-bitset-460a3860acfbbddd = { package = "cranelift-bitset", version = "0.135", default-features = false, features = ["enable-serde"] }
 libc = { version = "0.2", features = ["extra_traits"] }
-pulley-interpreter-af972fb15260cd59 = { package = "pulley-interpreter", version = "48", default-features = false, features = ["disas", "interp", "std"] }
+pulley-interpreter-af972fb15260cd59 = { package = "pulley-interpreter", version = "51", default-features = false, features = ["disas", "interp", "std"] }
 wasmtime-internal-core-af972fb15260cd59 = { package = "wasmtime-internal-core", version = "48", default-features = false, features = ["anyhow", "serde", "std"] }
 
 [target.aarch64-unknown-linux-gnu.dependencies]
@@ -154,7 +154,7 @@ hyper-util = { version = "0.1", features = ["client-legacy", "client-proxy", "ht
 libc = { version = "0.2" }
 linux-raw-sys = { version = "0.12", default-features = false, features = ["auxvec", "elf", "errno", "general", "ioctl", "no_std", "prctl"] }
 object = { version = "0.40", default-features = false, features = ["archive", "read_core", "unaligned", "write"] }
-pulley-interpreter-af972fb15260cd59 = { package = "pulley-interpreter", version = "48", default-features = false, features = ["disas", "interp", "std"] }
+pulley-interpreter-af972fb15260cd59 = { package = "pulley-interpreter", version = "51", default-features = false, features = ["disas", "interp", "std"] }
 rustix = { version = "1", features = ["fs", "mm", "param", "process", "termios", "time"] }
 time = { version = "0.3", features = ["formatting", "parsing"] }
 tokio = { version = "1", features = ["full"] }
@@ -165,7 +165,7 @@ wasmtime-internal-core-af972fb15260cd59 = { package = "wasmtime-internal-core", 
 [target.aarch64-unknown-linux-gnu.build-dependencies]
 cranelift-bitset-460a3860acfbbddd = { package = "cranelift-bitset", version = "0.135", default-features = false, features = ["enable-serde"] }
 libc = { version = "0.2" }
-pulley-interpreter-af972fb15260cd59 = { package = "pulley-interpreter", version = "48", default-features = false, features = ["disas", "interp", "std"] }
+pulley-interpreter-af972fb15260cd59 = { package = "pulley-interpreter", version = "51", default-features = false, features = ["disas", "interp", "std"] }
 wasmtime-internal-core-af972fb15260cd59 = { package = "wasmtime-internal-core", version = "48", default-features = false, features = ["anyhow", "serde", "std"] }
 
 ### END HAKARI SECTION
